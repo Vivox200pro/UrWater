@@ -1,0 +1,22 @@
+{
+  "name": "UrWater",
+  "short_name": "UrWater",
+  "description": "Plataforma ciudadana de gestión, monitoreo e inteligencia de datos hídricos para la ciudad de Sucre, Bolivia.",
+  "id": "urwater",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0369a1",
+  "lang": "es",
+  "categories": ["utilities", "government"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
